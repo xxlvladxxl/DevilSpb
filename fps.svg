@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description"><title id="title">GTA VI on M3 Pro • FPS from 17 samples</title><desc id="description">HDD run. Gaps are missing readings. Lowest interval 9.95 FPS.</desc>
+<defs><pattern id="gap" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0M-1 1L1 -1M8 10L10 8" stroke="#394455" stroke-width="1.5"/></pattern></defs>
+<rect width="1200" height="480" rx="18" fill="#101825"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="45.00" y="48.00" font-size="27" fill="#f8fafc" text-anchor="start" font-weight="700">GTA VI   /   M3 Pro   /   720p   /   HDD</text>
+<text x="1152.00" y="47.00" font-size="21" fill="#b5c5d8" text-anchor="end" font-weight="500">17 samples   ·   17.47 s recorded</text>
+<text x="45.00" y="93.00" font-size="18" fill="#b5c5d8" text-anchor="start" font-weight="500">Rendered FPS</text>
+<text x="1152.00" y="93.00" font-size="18" fill="#b5c5d8" text-anchor="end" font-weight="500">30 FPS cap   ·   Frame generation off</text>
+<rect x="127.35" y="119.60" width="152.61" height="246.40" rx="0" fill="url(#gap)"/>
+<rect x="443.25" y="119.60" width="40.29" height="246.40" rx="0" fill="url(#gap)"/>
+<rect x="644.73" y="119.60" width="40.30" height="246.40" rx="0" fill="url(#gap)"/>
+<rect x="803.02" y="119.60" width="118.64" height="246.40" rx="0" fill="url(#gap)"/>
+<text x="62.00" y="372.00" font-size="18" fill="#b5c5d8" text-anchor="end" font-weight="500">0</text>
+<path d="M80 366.0H1133" stroke="#48576b" stroke-width="1.1"/>
+<text x="62.00" y="295.00" font-size="18" fill="#b5c5d8" text-anchor="end" font-weight="500">10</text>
+<path d="M80 289.0H1133" stroke="#48576b" stroke-width="1.1"/>
+<text x="62.00" y="218.00" font-size="18" fill="#b5c5d8" text-anchor="end" font-weight="500">20</text>
+<path d="M80 212.0H1133" stroke="#48576b" stroke-width="1.1"/>
+<text x="62.00" y="141.00" font-size="18" fill="#b5c5d8" text-anchor="end" font-weight="500">30</text>
+<path d="M80 135.0H1133" stroke="#48576b" stroke-width="1.1"/>
+<rect x="89.75" y="135.00" width="36.20" height="231.00" rx="3" fill="#53d5c3"/>
+<rect x="281.36" y="223.24" width="41.38" height="142.76" rx="3" fill="#ffb578"/>
+<text x="302.05" y="213.24" font-size="18" fill="#ffc794" text-anchor="middle" font-weight="700">18.54</text>
+<rect x="325.55" y="132.00" width="36.98" height="234.00" rx="3" fill="#53d5c3"/>
+<rect x="365.33" y="135.00" width="37.50" height="231.00" rx="3" fill="#53d5c3"/>
+<rect x="405.63" y="135.08" width="36.21" height="230.92" rx="3" fill="#53d5c3"/>
+<rect x="484.93" y="135.00" width="37.50" height="231.00" rx="3" fill="#53d5c3"/>
+<rect x="525.23" y="135.00" width="37.50" height="231.00" rx="3" fill="#53d5c3"/>
+<rect x="565.54" y="135.31" width="37.55" height="230.69" rx="3" fill="#53d5c3"/>
+<rect x="605.89" y="134.61" width="37.44" height="231.39" rx="3" fill="#53d5c3"/>
+<rect x="686.43" y="188.98" width="36.22" height="177.02" rx="3" fill="#ffb578"/>
+<rect x="725.45" y="289.38" width="36.39" height="76.62" rx="3" fill="#ffb578"/>
+<text x="743.65" y="279.38" font-size="18" fill="#ffc794" text-anchor="middle" font-weight="700">9.95</text>
+<rect x="764.65" y="214.93" width="36.96" height="151.07" rx="3" fill="#ffb578"/>
+<rect x="923.05" y="134.85" width="37.47" height="231.15" rx="3" fill="#53d5c3"/>
+<rect x="963.33" y="135.00" width="37.50" height="231.00" rx="3" fill="#53d5c3"/>
+<rect x="1003.63" y="148.09" width="37.16" height="217.91" rx="3" fill="#53d5c3"/>
+<rect x="1043.60" y="152.25" width="36.53" height="213.75" rx="3" fill="#53d5c3"/>
+<rect x="1082.93" y="140.78" width="37.20" height="225.22" rx="3" fill="#53d5c3"/>
+<text x="80.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:22</text>
+<text x="275.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:27</text>
+<text x="470.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:32</text>
+<text x="665.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:37</text>
+<text x="860.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:42</text>
+<text x="1055.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="middle" font-weight="500">18:42:47</text>
+<text x="1152.00" y="398.00" font-size="17" fill="#b5c5d8" text-anchor="end" font-weight="500">UTC</text>
+<rect x="46.00" y="435.00" width="28.00" height="18.00" rx="2" fill="#53d5c3"/>
+<text x="86.00" y="451.00" font-size="18" fill="#e6edf7" text-anchor="start" font-weight="500">≥ 25 FPS</text>
+<rect x="225.00" y="435.00" width="28.00" height="18.00" rx="2" fill="#ffb578"/>
+<text x="265.00" y="451.00" font-size="18" fill="#e6edf7" text-anchor="start" font-weight="500">&lt; 25 FPS</text>
+<rect x="404.00" y="435.00" width="28.00" height="18.00" rx="2" fill="url(#gap)"/>
+<text x="444.00" y="451.00" font-size="18" fill="#e6edf7" text-anchor="start" font-weight="500">No sample</text>
+<text x="1152.00" y="451.00" font-size="17" fill="#b5c5d8" text-anchor="end" font-weight="500">Bar width = sample duration</text>
+</g></svg>
